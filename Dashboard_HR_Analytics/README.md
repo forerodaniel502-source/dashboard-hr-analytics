@@ -59,11 +59,13 @@ streamlit run app.py
 
 ## Captura del dashboard
 
-Pendiente de agregar.
+![Dashboard interactivo](captura_dashboard.png)
 
 ## Dashboard publicado
 
-Pendiente de publicación en Streamlit Community Cloud.
+El dashboard se encuentra disponible públicamente en:
+
+[Acceder al dashboard interactivo](https://dashboard-hr-analytics-daniel.streamlit.app/)
 
 ## Autor
 
